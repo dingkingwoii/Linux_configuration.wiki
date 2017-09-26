@@ -5,6 +5,7 @@ Welcome to the Linux_configuration wiki!
 /usr/lib/pepperflashplugin-nonfree/
 
 對於其他發行版，則需要移動到
+
 [Linux distro search paths for libpepflashplayer.so]
 /opt/google/chrome/PepperFlash/libpepflashplayer.so # google
 /usr/lib/pepperflashplugin-nonfree/libpepflashplayer.so # debian/ubuntu
